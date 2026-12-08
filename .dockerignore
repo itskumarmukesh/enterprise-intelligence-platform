@@ -1,0 +1,15 @@
+.git/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+data/vector_store/
+database/
+reports/
+tests/
+notebooks/

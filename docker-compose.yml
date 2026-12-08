@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    environment:
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./database:/app/database
+      - ./reports:/app/reports
+  app:
+    build: .
+    command: streamlit run app/streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      EIP_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

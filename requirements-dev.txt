@@ -1,0 +1,4 @@
+# Developer and learning tools. This file includes the runtime requirements.
+-r requirements.txt
+pytest>=8.0
+jupyterlab>=4.0

@@ -1,0 +1,2 @@
+{"id":"test_doc_01","question":"What does management say about competition?","expected_route":"documents","gold_document_id":"REPLACE_AFTER_LABELING","gold_pages":[],"required_concepts":["competition"],"difficulty":"medium"}
+{"id":"test_sql_01","question":"What was net income in fiscal year 2025?","expected_route":"sql","difficulty":"easy"}

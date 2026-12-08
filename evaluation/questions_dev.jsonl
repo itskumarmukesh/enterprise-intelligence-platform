@@ -1,0 +1,4 @@
+{"id":"doc_01","question":"What risks does Microsoft identify for its cloud business?","expected_route":"documents","gold_document_id":"REPLACE_WITH_DOWNLOADED_DOCUMENT_ID","gold_pages":[],"required_concepts":["cloud"],"difficulty":"medium"}
+{"id":"sql_01","question":"Show revenue for the last five fiscal years.","expected_route":"sql","difficulty":"easy"}
+{"id":"hybrid_01","question":"Why did revenue change in fiscal year 2025?","expected_route":"hybrid","gold_document_id":"REPLACE_WITH_DOWNLOADED_DOCUMENT_ID","gold_pages":[],"difficulty":"medium"}
+{"id":"research_01","question":"Compare artificial intelligence strategy language across annual reports.","expected_route":"research","gold_document_id":"REPLACE_WITH_DOWNLOADED_DOCUMENT_ID","gold_pages":[],"difficulty":"hard"}
